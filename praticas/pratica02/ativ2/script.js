@@ -7,3 +7,4 @@ function adicionarAoCarrinho() {
     document.getElementById("contador").innerText = quantidade;
     
 }
+/**/
